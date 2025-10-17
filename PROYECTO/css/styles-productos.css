@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poiret+One&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+:root {
+    /*variable para paleta de colores*/
+    --amarillo: #FFFDD0;
+    --azul-oscuro: #005A8D;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+    --fondo: linear-gradient(to top, #FFFDD0 10%, #FF69B4 30%, #40E0D0 100%); 
+
+    /* Variables para las tipografias */
+    --fuente1: "Open Sans", sans-serif;
+    --fuente2: "Poiret One", sans-serif;
+	--fuente3: "Roboto", sans-serif;
+}
+/*Afecta a todos los elementos de la pagina HTML*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--negro);
+    color: var(--amarillo);
+    font-family: var(--fuente1);
+    font-size: 18px;
+    line-height: 1.6;
+}
+/*HEADER*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--amarillo);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--amarillo);
+}
+#header-logo h1{
+    font-size: 30px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.nav-links li{
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: var(--blanco);
+    padding: 5px 10px;
+}
+
+/*----------------------------------------------------------*/
+/*SECCION*/
+main{
+    background-color: var(--amarillo);
+
+}
+
+.content-pal{
+    background-color: #9a9a9a66;
+    color: var(--negro);
+    text-align: center;
+    padding: 1px;
+    margin: 1px;
+}
+
+.content-button {
+    display: flex;
+    justify-content: space-evenly; /* Distribuye los botones equitativamente */
+    flex-wrap: wrap; /* Permite que los botones se reorganicen en varias filas si es necesario */
+    margin: 10px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    gap: 15px; /* Espaciado entre los botones */
+}
+
+.content-button button {
+    background-color: var(--negro);
+    color: var(--blanco);
+    border-radius: 5px;
+    padding: 12px;
+    width: 150px;
+    font-family: var(--fuente1);
+    font-size: 20px;
+    text-align: center;
+    cursor: pointer; /* Indica interactividad */
+    border: none; /* Elimina el borde por defecto */
+}
+
+.content-button button:hover {
+    background-color: #f54242; /* Cambia el color de fondo al pasar el cursor */
+    color: var(--negro); /* Cambia el color del texto */
+    transform: scale(1.05); /* Agranda ligeramente el botón */
+}
+
+/*RELLENO*/
+.about {
+    margin: 1px auto;
+    width: 900px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 0.4fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.about__img {
+    width: 50%;
+    height: 110%;
+    object-fit: cover;
+    grid-column: 1/5;
+    grid-row: 2/6;
+    border-style: groove;
+    border-color: var(--negro);
+}
+
+.about__gradient {
+    background-image: linear-gradient(to top, #FFFDD0 0%, #FF69B4 50%, #40E0D0 100%);
+    border-radius: 20px;
+    grid-column: 1/7;
+    grid-row: 2/7;
+}
+
+.about__article {
+    padding: 3%;
+    box-shadow: 0 0 10px -8px #00000084;
+    font-family: var(--fuente1);
+    color: var(--negro);
+    text-align: center;
+    font-size: 19px;
+    grid-column: 3/7;
+    grid-row: 2/5;
+}
+
+.about__article h1 {
+    font-size: 23px;
+}
+
+.about__paragraph {
+    line-height: 1.5;
+}
+
+.texto-helado{
+    text-align: center;
+    font-size: 5rem;
+    color: var(--negro);
+}
+/*----------------------------------------------------------*/
+/*Productos*/
+/*CONTENEDOR*/
+.contenedor{
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*NOVEDADES*/
+#novedades{
+    padding: 10px;
+    border-radius: 10px;
+    color: var(--blanco);
+    margin: 20px 0px;
+    text-align: center;
+    display: block;
+}
+
+#novedades h1{
+    font-size: 40px;
+    color: var(--negro);
+    margin: 1px;
+}
+
+#novedades p{
+    margin: 15px;
+}
+
+.espaciado{
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.contenedor-card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 100%;
+    margin: auto;
+    gap: 20px;
+}
+.content-helados{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 100%;
+    margin: 15px;
+    gap: 20px;
+}
+
+.helados{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 100%;
+    margin: auto;
+    gap: 20px;
+}
+
+.card-item{
+    position: relative;
+    width: 22%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 3px solid black;
+    margin: 10px;
+    z-index: 1;
+}
+
+.card-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    z-index: 0;
+}
+
+.card-item:hover img{
+    transform: scale(1.1);  /* Animación de la imagen en el hover */
+}
+
+.cap{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 2;
+}
+
+.card-item:hover .cap{
+    opacity: 1;
+}
+
+.cap h3{
+    margin: 0;
+    font-size: 25px;
+    color: var(--blanco);
+    text-align: center;
+}
+
+.cap p{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 5px;
+    color: var(--blanco);
+}
+
+.h-nov{
+    width: 100%;
+}
+
+.quantity-selector{
+    color: var(--blanco);
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.quantity-selector input{
+    width: 40px;
+    font-size: 20px;
+}
+
+/* Botón dentro de la imagen */
+
+.btn{
+    padding: 10px 30px;
+    background-color: #f1a23a;
+    color: var(--negro);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 0;
+    margin: 10px 0px;
+    width: 170px;
+    font-weight: bold;
+    text-align: center;
+    transition: opacity 0.5s ease, transform 0.3s ease;
+    transform: translateY(10px);
+    display: flex;
+}
+
+.cap:hover .btn{
+    opacity: 1; /* Hacer visible el botón */ 
+    transform: translateY(0); /* Suavizar la transición */
+}
+
+.btn:hover{
+    background-color: #f49b27;
+    color: var(--blanco);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+/*---------------------------------------------------------------------------------------*/
+/*FOOTER*/
+footer{
+    color: var(--blanco);
+    padding: 20px 40px;
+    text-align: center;
+}
+.footer-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1350px;
+    margin: auto;
+}
+.footer-section{
+    flex: 1;
+    min-width: 200px;
+}
+.footer-section h4{
+    font-family: var(--fuente2);
+    font-size: 2rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--amarillo);
+    display: inline-block;
+}
+.footer-section p{
+    font-family: var(--fuente3);
+}
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+}
+.footer-section ul li{
+    margin: 5px 0;
+}
+.footer-section ul li a{
+    text-decoration: none;
+    color: var(--blanco);
+    font-size: 1.1rem;
+}
+.social-icons a{
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 1.5rem;
+    color: var(--blanco);
+    text-decoration: none;
+}
+.footer-bottom{
+    margin-top: 20px;
+    border-top: 1px solid var(--amarillo);
+    padding-top: 10px;
+    font-size: 0.9rem;
+}
+
+
+
+
+

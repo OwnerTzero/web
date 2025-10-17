@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos</title>
+    <link rel="stylesheet" href="../css/styles-contacto.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        #calificacion h2,
+        #mensaje-calificacion {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div id="header-logo">
+            <h1>La Fiorentina Gelateria</h1>
+        </div>
+        <nav id="navbar">
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactos.html">Contáctanos</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <script src="js/script.js"></script>
+
+    <!-- Sección de Contacto -->
+    <section id="contactanos">
+        <div class="container">
+            <!-- Información de contacto -->
+            <div class="box-info">
+                <h1>CONTÁCTATE CON <br>NOSOTROS</h1>
+    
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>+51 1 4471338</p>
+                </div>
+    
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>lafiorentinaeirl@gmail.com</p>
+                </div>
+    
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>Ca. Narciso de la Colina 580, Surquillo 15047, Perú</p>
+                </div>
+
+            <!-- Sección de Calificación -->
+            <section id="calificacion" style="display: flex; flex-direction: column; align-items: center; margin: 2em 0;">
+                <h2>¡Califícanos!</h2>
+                <form class="form-calificacion" style="display: flex; flex-direction: column; align-items: center;">
+                    <div class="opciones-estrellas" style="display: flex; flex-direction: column; gap: 0.5em;">
+                        <label><input type="radio" name="calificacion" value="5"> 5 estrellas</label> 
+                        <label><input type="radio" name="calificacion" value="4"> 4 estrellas</label>
+                        <label><input type="radio" name="calificacion" value="3"> 3 estrellas</label>
+                        <label><input type="radio" name="calificacion" value="2"> 2 estrellas</label>
+                        <label><input type="radio" name="calificacion" value="1"> 1 estrella</label>
+                    </div>
+                </form>
+            </section>
+    </section>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contactos.html">Contáctanos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p>Email: lafiorentinaeirl@gmail.com</p>
+                <p>Teléfono: +51 1 4471338</p>
+                <p>Dirección: Ca. Narciso de la Colina 580, Surquillo 15047, Perú</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/heladerialafiorentinaperu/?_rdr" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Derechos reservados de La Fiorentina Gelateria</p>
+        </div>
+    </footer>
+</body>
+</html>

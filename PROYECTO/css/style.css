@@ -1,0 +1,389 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poiret+One&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+:root {
+    /*variable para paleta de colores*/
+    --amarillo: #FFFDD0;
+    --azul-oscuro: #005A8D;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+    --fondo: linear-gradient(to top, #FFFDD0 10%, #FF69B4 30%, #40E0D0 100%); 
+
+    /* Variables para las tipografias */
+    --fuente1: "Open Sans", sans-serif;
+    --fuente2: "Poiret One", sans-serif;
+	--fuente3: "Roboto", sans-serif;
+}
+/*Afecta a todos los elementos de la pagina HTML*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--negro);
+    color: var(--amarillo);
+    font-family: var(--fuente1);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/*HEADER*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--amarillo);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--amarillo);
+}
+#header-logo h1{
+    font-size: 30px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.nav-links li{
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: var(--blanco);
+    padding: 5px 10px;
+}
+/*----------------------------------------------------------------------------------------*/
+/*BANNER*/
+.banner{
+    background: url(../imagenes/portada.webp)no-repeat center center fixed;
+    min-height: 110vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+}
+.banner::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8),rgba(0,0,0,0.5));
+    z-index: 1;
+}
+.banner-content{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-size: 35px;
+}
+.banner-content h1{
+    color: var(--amarillo);
+}
+.banner-content p{
+    font-size: 25px;
+    padding-top: 17px;
+    padding-bottom: 15px;
+}
+.banner input{
+    width: 150px;
+    height: 50px;
+    background: var(--amarillo);
+    border-radius: 15px;
+    border: none;
+    font-size: 18px;
+    font-style: unset;
+    font-weight: bold;
+    font-family: var(--fuente3);
+    box-shadow: 1px 5px 9px rgba(0, 0, 0, 0.4);
+}
+
+.banner input:hover{
+    transform: scale(1.1);
+    background-color: #f5d142;
+    color: var(--negro);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.9);
+}
+/*-------------------------------------------------------------------------------------------*/
+/*CONTENEDOR*/
+.contenedor{
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+/*-------------------------------------------------------------------------------------------*/
+/*ESPACIADO*/
+.espaciado{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+/*---------------------------------------------------------------------------------------------*/
+/*TABLAS*/
+#tablas-container {
+    background: var(--fondo);
+    display: flex;
+    justify-content: center;   
+    align-items: center;   
+    gap: 35vh;                 
+    margin: auto;
+    flex-wrap: wrap;
+    height: 400px;   
+    color: var(--blanco);
+}
+
+.tabla-productos, .tabla-precios {
+    text-align: center;
+}
+
+.tabla-productos h2, .tabla-precios h2 {
+    margin-bottom: 15px;
+    font-size: 30px;
+    color: var(--negro);
+}
+
+#tablas-container table {
+    border-collapse: collapse; /* une los bordes */
+    width: 380px;              
+    background-color: #565656;
+    border: 1px solid #ccc;
+}
+
+#tablas-container td, #tablas-container th {
+    border: 1px solid #000000;
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+#tablas-container th {
+    background-color: var(--negro);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/*---------------------------------------------------------------------------------------------*/
+/*NOVEDADES*/
+#novedades{
+    padding: 5px;
+    border-radius: 10px;
+    color: var(--amarillo);
+    margin: 10px 0px;
+    text-align: center;
+}
+
+#novedades h2{
+    font-size: 40px;
+    color: var(--amarillo);
+    margin: 1px;
+}
+
+#novedades p{
+    margin: 15px;
+}
+.contenedor-nov{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    gap: 70px;
+}
+.prod-nov{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    border-radius: 25px;
+    width: 294px;
+    height: 500px;
+    overflow: hidden;
+    margin: 0px;
+    z-index: 1;
+    padding-bottom: 20px;
+}
+.prod-nov img{
+    border-radius: 35px;
+    width: 95%;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    z-index: 0;
+}
+.prod-nov:hover img{
+    transform: scale(1.1);
+}
+.prod-nov h3{
+    padding-top: 30px;
+    margin: 0px;
+}
+/*-----------------------------------------------------------------------------------------*/
+/*SABORES*/
+#sabores {
+    background-color: var(--amarillo);
+    color: var(--negro);
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px 0;
+}
+#sabores h2{
+    font-size: 50px;
+    margin: 1px;
+}
+#sabores p{
+    margin: 15px;
+}
+.contenedor-sabores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    max-width: 100%;
+    gap: 20px;
+    align-items: center;
+    margin: auto;
+}
+.sabor-item{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 3px solid black;
+    margin: 10px;
+    z-index: 1;
+}
+
+.h-sab {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.8);
+    transition: transform 0.5s ease;
+    z-index: 0;
+}
+
+.sabor-item:hover .h-sab {
+    transform: scale(1.1);
+}
+
+.cap-s {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 2;
+    color: var(--blanco);
+}
+
+.sabor-item:hover .cap-s {
+    opacity: 1;
+}
+/*-----------------------------------------------------------------------------------*/
+/*VER MAS*/
+.btn-verMas-Content{
+    display: flex;
+    justify-content: center;
+}
+.btn-verMas{
+    padding: 10px 30px;
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 1;
+    margin: 5px 0px 0px 0px;
+    width: 170px;
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+.btn-verMas:hover{
+    background-color: var(--negro);
+    transform: scale(1.2);
+    color: var(--blanco);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0,0.3);
+}
+
+/*---------------------------------------------------------------------------------------*/
+/*FOOTER*/
+footer{
+    color: var(--blanco);
+    padding: 20px 40px;
+    text-align: center;
+}
+.footer-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1350px;
+    margin: auto;
+}
+.footer-section{
+    flex: 1;
+    min-width: 200px;
+}
+.footer-section h4{
+    font-family: var(--fuente2);
+    font-size: 2rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--amarillo);
+    display: inline-block;
+}
+.footer-section p{
+    font-family: var(--fuente3);
+}
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+}
+.footer-section ul li{
+    margin: 5px 0;
+}
+.footer-section ul li a{
+    text-decoration: none;
+    color: var(--blanco);
+    font-size: 1.1rem;
+}
+.social-icons a{
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 1.5rem;
+    color: var(--blanco);
+    text-decoration: none;
+}
+.footer-bottom{
+    margin-top: 20px;
+    border-top: 1px solid var(--amarillo);
+    padding-top: 10px;
+    font-size: 0.9rem;
+}
